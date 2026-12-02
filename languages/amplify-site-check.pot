@@ -1,0 +1,1041 @@
+# Copyright (C) 2026 Amplify
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Amplify Site Check 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/amplify-site-check\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-28T00:07:17+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: amplify-site-check\n"
+
+#. Plugin Name of the plugin
+#: amplify-site-check.php
+#: includes/class-amplify-site-check-admin.php:45
+msgid "Amplify Site Check"
+msgstr ""
+
+#. Author URI of the plugin
+#: amplify-site-check.php
+msgid "https://amplify.is"
+msgstr ""
+
+#. Description of the plugin
+#: amplify-site-check.php
+msgid "Scans the published pages of this site for broken links and images, missing titles, meta descriptions and alt text, invalid structured data, and pages that return errors. Shows each issue with how to fix it."
+msgstr ""
+
+#. Author of the plugin
+#: amplify-site-check.php
+#: includes/class-amplify-site-check-admin.php:160
+msgid "Amplify"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:46
+#: includes/class-amplify-site-check-admin.php:161
+msgid "Site Check"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:61
+msgid "Run a scan"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:93
+#: includes/class-amplify-site-check-admin.php:131
+#: includes/class-amplify-site-check-admin.php:144
+msgid "You do not have permission to run Site Check."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:101
+msgid "Site Check needs the PHP DOM extension, which is not available on this server. Ask your host to enable it."
+msgstr ""
+
+#. translators: %s: reason.
+#: includes/class-amplify-site-check-admin.php:113
+#, php-format
+msgid "Site Check could not open the home page of this site. %s Some hosts block requests from a site to itself; a security plugin or maintenance mode can do the same."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:165
+msgid "Get Amplify to fix it"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:165
+#: includes/class-amplify-site-check-admin.php:405
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:169
+msgid "Scan again"
+msgstr ""
+
+#. translators: 1: site host, 2: page limit.
+#: includes/class-amplify-site-check-admin.php:180
+#, php-format
+msgid "Checks up to %2$d published pages of %1$s for broken links and images, missing titles, descriptions and alt text, and other common problems. The scan only reads public pages; it does not change your site and sends nothing to Amplify."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:199
+msgid "Scanning… this can take up to 30 seconds."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:222
+msgid "Also check links to other sites"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:224
+msgid "Off by default. When ticked, Site Check sends one request to each linked address on another site to see if it still works."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:237
+msgid "Run your first scan"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:239
+msgid "Reads the home page, published pages and recent posts, up to 8 pages."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:240
+msgid "Checks up to 12 links and images on this site to see if they still work."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:241
+msgid "Lists each problem by severity, with how to fix it in WordPress."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:242
+msgid "The last report is kept for one hour so you can come back to it. Nothing else is stored."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:244
+msgid "Scan this site"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:265
+#: includes/class-amplify-site-check-checks.php:87
+msgid "Error"
+msgid_plural "Errors"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-admin.php:266
+#: includes/class-amplify-site-check-checks.php:88
+msgid "Warning"
+msgid_plural "Warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-admin.php:267
+#: includes/class-amplify-site-check-checks.php:89
+msgid "Note"
+msgid_plural "Notes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-admin.php:268
+msgid "Page read"
+msgid_plural "Pages read"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: time since the scan, 2: number of links and images checked.
+#: includes/class-amplify-site-check-admin.php:275
+#, php-format
+msgid "Scanned %1$s ago. %2$s"
+msgstr ""
+
+#. translators: %d: number of links and images.
+#: includes/class-amplify-site-check-admin.php:280
+#, php-format
+msgid "%d link or image checked."
+msgid_plural "%d links and images checked."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-admin.php:290
+msgid "No issues found"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:291
+msgid "Site Check found nothing to fix on the pages it read. Scan again after you publish changes."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:294
+msgid "Filter issues"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:296
+msgid "All"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:301
+msgid "Errors"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:302
+msgid "Warnings"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:303
+msgid "Notes"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:312
+msgid "Type"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:314
+msgid "All types"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:323
+msgid "Page"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:325
+msgid "All pages"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:333
+msgid "No issues match these filters."
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:347
+msgid "How to fix it:"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:358
+msgid "About this scan"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:368
+msgid "Pages read"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:372
+msgid "Address"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:373
+msgid "Status"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:374
+msgid "Title"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:375
+msgid "Response"
+msgstr ""
+
+#. translators: %d: milliseconds.
+#: includes/class-amplify-site-check-admin.php:387
+#, php-format
+msgid "%d ms"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:400
+msgid "Clear this report"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:404
+msgid "Rather not fix these yourself?"
+msgstr ""
+
+#: includes/class-amplify-site-check-admin.php:405
+msgid "Amplify can do it for you."
+msgstr ""
+
+#. translators: 1: image limit, 2: link limit, 3: page address.
+#: includes/class-amplify-site-check-analyzer.php:83
+#, php-format
+msgid "Only the first %1$d images and %2$d links were read on %3$s."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: includes/class-amplify-site-check-analyzer.php:115
+#, php-format
+msgid "%d pages share a title"
+msgstr ""
+
+#. translators: %s: the shared title.
+#: includes/class-amplify-site-check-analyzer.php:117
+#, php-format
+msgid "These pages all use the title “%s”. In search results they look like the same page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:118
+msgid "Give each page its own title. The title usually comes from the page or post title in the editor; if you use an SEO plugin, set a separate SEO title for each page there."
+msgstr ""
+
+#. translators: %d: number of pages.
+#: includes/class-amplify-site-check-analyzer.php:135
+#, php-format
+msgid "%d pages share a meta description"
+msgstr ""
+
+#. translators: %s: the shared description.
+#: includes/class-amplify-site-check-analyzer.php:137
+#, php-format
+msgid "These pages repeat the same description: “%s”."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:138
+msgid "Write a separate meta description for each page in your SEO plugin’s settings for that page. Describe what is on that page, not the whole site."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:240
+msgid "Site Check asked for this address and the site said it is not there. The other checks were skipped because an error page is not the real page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:241
+msgid "Restore the page from Pages → Trash, publish a page at this address, or remove the links that point here. A redirect plugin can send visitors from the old address to a new one."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-amplify-site-check-analyzer.php:244
+#, php-format
+msgid "Site Check received HTTP %d, so this page was not read. It is not marked as missing. A security plugin, firewall or maintenance mode may be refusing the scanner."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:245
+msgid "Make sure the page is published and public, and that a security or maintenance plugin is not blocking requests from the site to itself. Then scan again."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-amplify-site-check-analyzer.php:248
+#, php-format
+msgid "Site Check received HTTP %d for this address, so the page was not checked further."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:249
+msgid "Confirm the page is published and publicly reachable. For a 5xx error, check the PHP error log or turn off recently changed plugins, then scan again."
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-amplify-site-check-analyzer.php:256
+#, php-format
+msgid "Page returned HTTP %d"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:280
+#: includes/class-amplify-site-check-checks.php:107
+msgid "Missing page title"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:281
+msgid "This page has no title text. A search result may show the address instead of a name."
+msgstr ""
+
+#. translators: 1: minimum characters, 2: maximum characters.
+#: includes/class-amplify-site-check-analyzer.php:283
+#, php-format
+msgid "Give the page a title in the editor, and check that your theme supports the “title-tag” feature. If you use an SEO plugin, set an SEO title of about %1$d–%2$d characters."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:293
+#: includes/class-amplify-site-check-checks.php:111
+msgid "More than one title"
+msgstr ""
+
+#. translators: 1: number of title elements, 2: the first title.
+#: includes/class-amplify-site-check-analyzer.php:295
+#, php-format
+msgid "This page has %1$d title elements. The browser uses the first one: “%2$s”."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:296
+msgid "This usually happens when the theme prints a title tag and an SEO plugin adds another. Keep one source of titles, or ask the theme author to use the “title-tag” theme feature."
+msgstr ""
+
+#. translators: %d: number of title elements.
+#: includes/class-amplify-site-check-analyzer.php:299
+#, php-format
+msgid "%d title elements"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:309
+msgid "Title is very short"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:309
+msgid "Title is long"
+msgstr ""
+
+#. translators: 1: title length, 2: minimum, 3: maximum.
+#: includes/class-amplify-site-check-analyzer.php:311
+#, php-format
+msgid "The title is %1$d characters. Titles of about %2$d–%3$d characters fit a search result without being a fragment."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:312
+msgid "Edit the page title, or the SEO title in your SEO plugin, so it names the page and stays inside that range."
+msgstr ""
+
+#. translators: 1: title, 2: length.
+#. translators: 1: description, 2: length.
+#: includes/class-amplify-site-check-analyzer.php:315
+#: includes/class-amplify-site-check-analyzer.php:364
+#, php-format
+msgid "“%1$s” (%2$d characters)"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:329
+#: includes/class-amplify-site-check-checks.php:123
+msgid "Missing meta description"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:330
+msgid "This page has no meta description. A search result may quote a random sentence from the page."
+msgstr ""
+
+#. translators: 1: minimum characters, 2: maximum characters.
+#: includes/class-amplify-site-check-analyzer.php:332
+#, php-format
+msgid "WordPress does not add meta descriptions on its own. Use an SEO plugin and write a description of about %1$d–%2$d characters for this page that says what a visitor will find."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:342
+#: includes/class-amplify-site-check-checks.php:127
+msgid "More than one meta description"
+msgstr ""
+
+#. translators: %d: number of meta descriptions.
+#: includes/class-amplify-site-check-analyzer.php:344
+#, php-format
+msgid "This page has %d meta descriptions. Search engines will pick one."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:345
+msgid "Two plugins, or a plugin and the theme, are both adding a description. Keep only one SEO plugin active, or turn off the description output in one of them."
+msgstr ""
+
+#. translators: %d: number of meta descriptions.
+#: includes/class-amplify-site-check-analyzer.php:348
+#, php-format
+msgid "%d meta descriptions"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:358
+msgid "Meta description is short"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:358
+msgid "Meta description is long"
+msgstr ""
+
+#. translators: 1: length, 2: minimum, 3: maximum.
+#: includes/class-amplify-site-check-analyzer.php:360
+#, php-format
+msgid "The meta description is %1$d characters. About %2$d–%3$d characters is a useful length for search results."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:361
+msgid "Edit the description in your SEO plugin’s settings for this page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:391
+#: includes/class-amplify-site-check-checks.php:179
+msgid "Missing H1"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:392
+msgid "This page has no H1. The H1 should be the heading that names the page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:393
+msgid "Most themes print the page title as the H1. If yours hides it, add a Heading block set to H1 at the top of the content, and use H2 and H3 under it."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:400
+msgid "(empty heading)"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:406
+#: includes/class-amplify-site-check-checks.php:183
+msgid "More than one H1"
+msgstr ""
+
+#. translators: %d: number of H1 headings.
+#: includes/class-amplify-site-check-analyzer.php:408
+#, php-format
+msgid "This page has %d H1 headings. One H1 should name the page; the others can be H2."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:409
+msgid "In the block editor, select the extra headings and change their level to H2 or H3. If the theme already prints the title as H1, don’t add another H1 in the content."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:421
+msgid "the start of the page"
+msgstr ""
+
+#. translators: 1: heading level, 2: heading text, 3: previous level or "the start of the page".
+#: includes/class-amplify-site-check-analyzer.php:424
+#, php-format
+msgid "H%1$d “%2$s” follows %3$s"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:426
+msgid "(empty)"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:437
+#: includes/class-amplify-site-check-checks.php:187
+msgid "Heading level skipped"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:438
+msgid "Headings jump a level, so the outline of the page is harder to follow. Headings in the theme’s header, footer or widgets count too."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:439
+msgid "In the block editor, open List View to see the heading outline, then set levels in order: H1, then H2, then H3. Don’t skip from H1 to H3 just for a smaller font; change the font size instead."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:460
+msgid "(no address)"
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-amplify-site-check-analyzer.php:483
+#, php-format
+msgid "%d image missing alt text"
+msgid_plural "%d images missing alt text"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:484
+msgid "These images have no alt attribute. Screen readers skip them, and search engines can’t tell what they show. An empty alt is fine when a picture is purely decorative."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:485
+msgid "Select each image in the block editor and fill in “Alternative text” in the block settings, or set it once in Media → Library. If the image adds no information, mark it decorative so it gets an empty alt on purpose."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:496
+#: includes/class-amplify-site-check-checks.php:143
+msgid "Generic alt text"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:497
+msgid "Some alt text is a file name or a word like “image”. That doesn’t tell anyone what the picture shows."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:498
+msgid "Replace the alternative text with a short description of the picture, or leave it empty if the image is decorative."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-amplify-site-check-analyzer.php:510
+#, php-format
+msgid "%d image has no source"
+msgid_plural "%d images have no source"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:511
+msgid "An image tag on this page doesn’t point at a file, so visitors see a broken picture."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:512
+msgid "In the editor, replace the image or remove the empty Image block. Check custom HTML blocks too."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-amplify-site-check-analyzer.php:515
+#, php-format
+msgid "%d img without src or srcset"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:524
+msgid "Image width and height not set"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:525
+msgid "These images don’t set both width and height. The page can jump when they load. This is a hint from the HTML, not a measured layout-shift score."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:526
+msgid "Images added from the Media Library get width and height automatically. Re-insert images that were pasted as HTML or come from a page builder, or set their size in the block settings."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-amplify-site-check-analyzer.php:539
+#, php-format
+msgid "%d broken image"
+msgid_plural "%d broken images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:540
+msgid "These images are hosted on another site and returned an error. The other site may have moved or removed them."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:540
+msgid "These image addresses returned an error when Site Check requested them."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:541
+msgid "Open the page in the editor, select the image and choose “Replace” to pick a file from the Media Library. If the file was deleted from the server, upload it again."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:552
+msgid "Insecure file on a secure page"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:553
+msgid "This page is HTTPS, but it loads an image, script, stylesheet or frame over HTTP. Browsers may block that file."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:554
+msgid "Change the file address to https://. If old content still uses http:// addresses, check that Settings → General uses https for both addresses, then update the old links in your content."
+msgstr ""
+
+#. translators: %d: number of links.
+#: includes/class-amplify-site-check-analyzer.php:604
+#, php-format
+msgid "%d link with no destination"
+msgid_plural "%d links with no destination"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:605
+msgid "These links have text but no address, so a click doesn’t open a page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:606
+msgid "In the editor, select the linked text or button and add the address, or remove the link."
+msgstr ""
+
+#. translators: %d: number of links.
+#: includes/class-amplify-site-check-analyzer.php:609
+#, php-format
+msgid "%d link with an empty href"
+msgid_plural "%d links with an empty href"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of links.
+#: includes/class-amplify-site-check-analyzer.php:619
+#, php-format
+msgid "%d link with no name"
+msgid_plural "%d links with no name"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:620
+msgid "These links have an address but no text, image description or aria-label, so screen readers can only read out the address."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:621
+msgid "Add visible text to the link. For an image or icon link, give the image alternative text that says where the link goes."
+msgstr ""
+
+#. translators: %d: number of links.
+#: includes/class-amplify-site-check-analyzer.php:633
+#, php-format
+msgid "%d link points at #"
+msgid_plural "%d links point at #"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:634
+msgid "These links use # as the whole address, with no section id. They look clickable and stay put."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:635
+msgid "Point each link at a real page, or at a section with an HTML anchor (set under Advanced in the block settings), such as #pricing. Remove the link if it isn’t meant to go anywhere."
+msgstr ""
+
+#. translators: %d: number of links.
+#: includes/class-amplify-site-check-analyzer.php:638
+#, php-format
+msgid "%d × href=\"#\""
+msgstr ""
+
+#. translators: %d: number of links.
+#: includes/class-amplify-site-check-analyzer.php:649
+#, php-format
+msgid "%d broken link"
+msgid_plural "%d broken links"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:650
+msgid "These links leave the site, and the other site returned an error."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:650
+msgid "These addresses returned an error when Site Check requested them."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:651
+msgid "Edit the page, find the link or button that uses this address and point it at a page that exists, or remove it. Links in menus are under Appearance → Menus or in the Navigation block."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:671
+msgid "Page language is not set"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:672
+msgid "The html element has no lang attribute, so browsers and search engines have to guess the language."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:673
+msgid "WordPress adds the language when the theme calls language_attributes() on the html tag. Check Settings → General → Site Language, and ask the theme author to add it if it is missing."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:684
+#: includes/class-amplify-site-check-checks.php:207
+msgid "Missing canonical link"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:685
+msgid "This page doesn’t name a preferred address. That matters when more than one URL shows the same page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:686
+msgid "WordPress adds a canonical link to single posts and pages. For the home page and archives, an SEO plugin can add one."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:695
+#: includes/class-amplify-site-check-checks.php:211
+msgid "More than one canonical link"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:696
+msgid "This page lists more than one canonical address. Search engines then have to guess which one you meant."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:697
+msgid "Two plugins, or a plugin and the theme, are both printing a canonical link. Keep one SEO plugin in charge of canonical links."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:709
+#: includes/class-amplify-site-check-checks.php:215
+msgid "Missing viewport"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:710
+msgid "This page doesn’t set a viewport, so a phone may show it zoomed out or wider than the screen."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:711
+msgid "Block themes and most modern themes add a viewport meta tag. If yours doesn’t, switch to a responsive theme or ask the theme author to add one."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:732
+msgid "Social preview tags missing"
+msgstr ""
+
+#. translators: %s: list of missing tags.
+#: includes/class-amplify-site-check-analyzer.php:734
+#, php-format
+msgid "This page is missing %s. A link shared in chat or social apps may show a thin preview."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:735
+msgid "WordPress does not add social preview tags on its own. Most SEO plugins add them; set a title, description and featured image for the page."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:747
+#: includes/class-amplify-site-check-checks.php:223
+msgid "Missing site icon"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:748
+msgid "This page doesn’t link a favicon, so a browser tab may show a generic icon."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:749
+msgid "Upload a Site Icon: in a block theme go to Settings → General, or in a classic theme go to Appearance → Customize → Site Identity."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:769
+msgid "Structured data is not valid JSON"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:770
+msgid "A JSON-LD block on this page doesn’t parse, so search engines ignore it."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:771
+msgid "Find the script of type application/ld+json, in a Custom HTML block, the theme or a plugin setting, and fix the JSON. It has to parse, and it should include @type."
+msgstr ""
+
+#. translators: %d: number of blocks.
+#: includes/class-amplify-site-check-analyzer.php:774
+#, php-format
+msgid "%d JSON-LD block failed to parse"
+msgid_plural "%d JSON-LD blocks failed to parse"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:784
+#: includes/class-amplify-site-check-checks.php:191
+msgid "Missing structured data"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:785
+msgid "This page has no JSON-LD and no microdata. A search result can still list the page, but it has less machine-readable detail."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:786
+msgid "Most SEO plugins add JSON-LD such as WebSite, Organization or Article. You can also add a script of type application/ld+json that matches the page. It must include @type."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:795
+#: includes/class-amplify-site-check-checks.php:199
+msgid "Structured data has no type"
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:796
+msgid "JSON-LD is present, but none of it has an @type, so it doesn’t name what the page is."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:797
+msgid "Add @type to the JSON-LD, for example WebSite, Organization, Article or LocalBusiness."
+msgstr ""
+
+#. translators: %d: number of scripts.
+#: includes/class-amplify-site-check-analyzer.php:818
+#, php-format
+msgid "%d script blocks the first paint"
+msgid_plural "%d scripts block the first paint"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:819
+msgid "These script files load in the head without async, defer or type=module, so the browser waits for them before drawing the page. This is a hint from the HTML, not a Lighthouse score."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:820
+msgid "Scripts come from the theme and plugins. Many performance plugins can defer them; plugin authors can load scripts in the footer or with the defer strategy in wp_enqueue_script()."
+msgstr ""
+
+#. translators: %d: number of scripts.
+#: includes/class-amplify-site-check-analyzer.php:823
+#, php-format
+msgid "%d blocking script in head"
+msgid_plural "%d blocking scripts in head"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-analyzer.php:835
+msgid "Large HTML document"
+msgstr ""
+
+#. translators: %s: size.
+#: includes/class-amplify-site-check-analyzer.php:837
+#, php-format
+msgid "Site Check stopped reading this page at %s, so later content was not checked. This is a file size, not a PageSpeed score."
+msgstr ""
+
+#. translators: %s: size.
+#: includes/class-amplify-site-check-analyzer.php:837
+#, php-format
+msgid "The HTML of this page is %s, over the 500 KB hint. This is the document size, not a PageSpeed score."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:838
+msgid "Split very long pages, show fewer posts per archive page under Settings → Reading, and avoid pasting large blocks of inline code or base64 images."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:851
+#: includes/class-amplify-site-check-checks.php:235
+msgid "Slow response"
+msgstr ""
+
+#. translators: %s: seconds.
+#: includes/class-amplify-site-check-analyzer.php:853
+#, php-format
+msgid "This page took %s seconds to respond to Site Check. That is one request from the scanner, not a Core Web Vitals or PageSpeed result."
+msgstr ""
+
+#: includes/class-amplify-site-check-analyzer.php:854
+msgid "A page cache plugin, or caching at your host, usually helps most. Check for slow plugins if every page is slow."
+msgstr ""
+
+#. translators: 1: list of items, 2: number of further items.
+#: includes/class-amplify-site-check-analyzer.php:948
+#, php-format
+msgid "%1$s, and %2$d more"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:71
+msgid "Links and images"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:72
+msgid "Titles and descriptions"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:73
+msgid "Headings"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:74
+msgid "Structured data"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:75
+msgid "Page setup"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:76
+msgid "Speed hints"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:103
+msgid "Page could not be read"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:115
+msgid "Title length"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:119
+msgid "Duplicate page title"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:131
+msgid "Meta description length"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:135
+msgid "Duplicate meta description"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:139
+msgid "Missing alt text"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:147
+msgid "Image missing a source"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:151
+msgid "Broken image"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:155
+msgid "Image size not set"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:159
+msgid "Insecure embedded file"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:163
+msgid "Link with no destination"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:167
+msgid "Link with no name"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:171
+msgid "Link that goes nowhere"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:175
+msgid "Broken link"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:195
+msgid "Structured data is invalid JSON"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:203
+msgid "Missing language"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:219
+msgid "Missing social preview tags"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:227
+msgid "Scripts block the first paint"
+msgstr ""
+
+#: includes/class-amplify-site-check-checks.php:231
+msgid "Large HTML"
+msgstr ""
+
+#. translators: 1: page address, 2: reason.
+#: includes/class-amplify-site-check-scanner.php:127
+#, php-format
+msgid "Skipped %1$s. %2$s"
+msgstr ""
+
+#. translators: 1: number of pages read, 2: number of pages left.
+#: includes/class-amplify-site-check-scanner.php:136
+#, php-format
+msgid "Read %1$d page and left %2$d for a later scan, to keep the scan short."
+msgid_plural "Read %1$d pages and left %2$d for a later scan, to keep the scan short."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number checked, 2: number left.
+#: includes/class-amplify-site-check-scanner.php:204
+#, php-format
+msgid "Checked %1$d links and images and left %2$d for a later scan."
+msgstr ""
+
+#. translators: %d: number of links and images.
+#: includes/class-amplify-site-check-scanner.php:247
+#, php-format
+msgid "%d link or image was not checked, to keep the scan short. It was not marked as broken."
+msgid_plural "%d links and images were not checked, to keep the scan short. They were not marked as broken."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-amplify-site-check-scanner.php:252
+msgid "Some links could not be checked because they did not answer or are not public. They were not marked as broken."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:255
+msgid "Links and images on other sites were not checked. Tick “Also check links to other sites” to include them."
+msgstr ""
+
+#. translators: %d: page limit.
+#: includes/class-amplify-site-check-scanner.php:259
+#, php-format
+msgid "Stopped after %d pages."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:359
+msgid "The site redirected in a loop."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:363
+msgid "The address is on another site."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:366
+msgid "The scan reached its request limit."
+msgstr ""
+
+#. translators: %d: seconds.
+#: includes/class-amplify-site-check-scanner.php:385
+#, php-format
+msgid "No answer within %d seconds."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:388
+msgid "WordPress does not allow requests to this address."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:390
+msgid "The connection failed before the site answered."
+msgstr ""
+
+#: includes/class-amplify-site-check-scanner.php:416
+msgid "The site redirected too many times."
+msgstr ""
